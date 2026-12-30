@@ -57,6 +57,16 @@ flowchart LR
 
 ## Quick Start
 
+### Download (needs Java 17 or newer)
+
+Download [pos-inventory-api.jar](https://github.com/damsarachethiyaa-dev/pos-inventory-api/releases/latest/download/pos-inventory-api.jar), then:
+
+```bash
+java -jar pos-inventory-api.jar --server.address=127.0.0.1
+```
+
+Open **http://localhost:8080/swagger-ui.html**. It starts with demo accounts and keeps its data in memory only. Before real use, set your own `JWT_SECRET`, a PostgreSQL database and `APP_SEED_ENABLED=false`.
+
 ### Option 1: Run Locally (Zero Setup — H2 in PostgreSQL Mode)
 
 ```bash
